@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Uploads / data
+data/
+instance/
+
+# VS Code
+.vscode/

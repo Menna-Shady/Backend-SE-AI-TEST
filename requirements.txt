@@ -1,0 +1,11 @@
+Flask
+Flask-CORS
+Flask-Limiter
+validators
+joblib
+pandas
+scikit-learn
+requests
+python-dotenv
+numpy
+flask_sqlalchemy
